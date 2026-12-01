@@ -4,13 +4,18 @@ let btns=["yellow","red","blue","green"];
 let started=false;
 let level=0;
 let h2=document.querySelector("h2");
-document.addEventListener("keypress",function(){
-   if (started==false){
-    console.log("game started");
-    started=true;
-    levelUp();
-   }
-});
+function startGame(){
+ if(started==false){
+ console.log("game started");
+ started=true;
+ levelUp();
+ }
+}
+
+document.addEventListener("keypress", startGame);
+document.addEventListener("touchstart", startGame);
+
+
 function gameFlash(btn){
     btn.classList.add("flash");
     setTimeout(function(){
