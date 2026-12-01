@@ -4,6 +4,7 @@ A colour-sequence memory game built using HTML, CSS and JavaScript.
 
 Live Demo
 Play the Game: https://divyajyoti25.github.io/Simon-Says/
+
 Features:
 * Interactive memory-based gameplay.
 * Increasing difficulty with every level.
